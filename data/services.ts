@@ -73,6 +73,9 @@ export const services: ServiceItem[] = [
     ],
     relatedLinks: [
       { label: "What to compare in a website quote", href: "/small-business-website-quote-kansas-city" },
+      { label: "Website redesign checklist", href: "/website-redesign-checklist-kansas-city" },
+      { label: "Small business website checklist", href: "/small-business-website-checklist-kansas-city" },
+      { label: "Website builder vs custom website", href: "/website-builder-vs-custom-website-for-small-businesses" },
       { label: "Search engine optimization", href: "/services/search-engine-optimization" },
       { label: "Google and Meta ads", href: "/services/google-ads-management" },
       { label: "View website work", href: "/work" },
@@ -152,6 +155,8 @@ export const services: ServiceItem[] = [
     ],
     relatedLinks: [
       { label: "SEO for service businesses: a practical guide", href: "/seo-for-service-businesses" },
+      { label: "Local SEO checklist for Kansas City", href: "/local-seo-checklist-kansas-city-small-businesses" },
+      { label: "SEO vs. Google Ads", href: "/seo-vs-google-ads-kansas-city-small-businesses" },
       { label: "Conversion-focused websites", href: "/services/website-design" },
       { label: "Google and Meta ads", href: "/services/google-ads-management" },
       { label: "Kansas City service areas", href: "/locations" },
@@ -230,6 +235,9 @@ export const services: ServiceItem[] = [
       }
     ],
     relatedLinks: [
+      { label: "Google Ads budget guide for Kansas City", href: "/google-ads-kansas-city-small-business-budget-guide" },
+      { label: "Using Google Ads Ask Advisor", href: "/google-ads-ai-ask-advisor-kansas-city" },
+      { label: "SEO vs. Google Ads", href: "/seo-vs-google-ads-kansas-city-small-businesses" },
       { label: "Conversion-focused websites", href: "/services/website-design" },
       { label: "Search engine optimization", href: "/services/search-engine-optimization" },
       { label: "View selected work", href: "/work" },

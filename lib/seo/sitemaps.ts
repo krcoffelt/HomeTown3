@@ -82,21 +82,13 @@ ${maps}
 }
 
 export function getPagesSitemapXml() {
+  // Case studies live only in the content sitemap so each URL is listed once.
   return buildUrlSet(
-    [
-      ...coreRouteSeoEntries.map((entry) => ({
-        loc: entry.path,
-        lastmod: entry.updatedAt,
-        changefreq: entry.changeFrequency
-      })),
-      ...projects
-        .filter((project) => project.problem && project.solution && project.result)
-        .map((project) => ({
-          loc: `/case-studies/${project.slug}`,
-          lastmod: project.updatedAt,
-          changefreq: "monthly"
-        }))
-    ]
+    coreRouteSeoEntries.map((entry) => ({
+      loc: entry.path,
+      lastmod: entry.updatedAt,
+      changefreq: entry.changeFrequency
+    }))
   );
 }
 

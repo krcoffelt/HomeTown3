@@ -128,6 +128,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
     { label: "More Website Work", href: "/work", description: "Recent Hometown website projects and case studies." }
   ];
 
+  const headline = project.headline ?? "website design built around real outcomes";
   const currentIndex = caseStudyProjects.findIndex((item) => item.slug === project.slug);
   const nextProject = caseStudyProjects[(currentIndex + 1) % caseStudyProjects.length];
 
@@ -138,11 +139,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
       <PageIntro
         crumbs={[{ name: "Home", href: "/" }, { name: "Work", href: "/work" }, { name: project.clientName }]}
         badge={`${project.category} website case study`}
-        title={`${project.clientName}: website design built around real outcomes`}
+        title={`${project.clientName}: ${headline}`}
         titleLines={[
-          project.clientName,
+          <span key="name">
+            {project.clientName}
+            <span className="sr-only">:</span>
+          </span>,
           <span key="sub" className="serif-accent text-primary-foreground/60">
-            website design built around real outcomes
+            {headline}
           </span>
         ]}
         subtitle={project.summary}

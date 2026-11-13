@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Accordion } from "@/components/ui/accordion";
 import { SectionShell } from "@/components/layout/section-shell";
@@ -27,6 +28,13 @@ export function FAQSection({ page, ctaHref = "/contact#form" }: FAQSectionProps)
               Get a free audit
             </Button>
           </div>
+          <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted-foreground">
+            Prefer to read first?{" "}
+            <Link href="/blog" className="link-underline font-medium text-foreground">
+              Browse our guides for Kansas City small businesses
+            </Link>
+            .
+          </p>
         </div>
         <div className="lg:col-span-8">
           <Accordion items={items} />

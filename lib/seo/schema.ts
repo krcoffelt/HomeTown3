@@ -111,7 +111,6 @@ export function organizationSchema() {
     image: absoluteUrl(site.brand.socialImage),
     areaServed: areaServedSchema(),
     knowsAbout,
-    hasOfferCatalog: offerCatalogSchema(),
     contactPoint: [contactPointSchema()],
     sameAs: maybe(site.sameAs.length ? site.sameAs : undefined)
   };

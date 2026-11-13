@@ -4,6 +4,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Noble Hardwoods",
     slug: "noble-hardwoods",
+    headline: "a Kansas City flooring website that lifted quotes 65%",
     clientName: "Noble Hardwoods",
     category: "Home Services",
     summary:
@@ -62,6 +63,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Dragonfly Catering",
     slug: "dragonfly-catering",
+    headline: "a chef-led catering website for Chester County events",
     clientName: "Dragonfly Catering",
     category: "Catering",
     summary: "Chef-led catering website for weddings, private dinners, and gatherings in Chester County, Pennsylvania.",
@@ -106,6 +108,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Project Salvation",
     slug: "project-salvation",
+    headline: "a ministry website built to move people to action",
     clientName: "Project Salvation",
     category: "Ministry",
     summary: "Bold ministry website for a multi-city evangelistic movement led by Tyshone Roland.",
@@ -127,6 +130,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Plate KC",
     slug: "plate-kc",
+    headline: "a Leawood restaurant website that quadrupled mobile reservations",
     clientName: "Plate KC",
     category: "Restaurant",
     summary: "Leawood restaurant website that lifted mobile reservation conversion from 2.7% to 11.2% and added 34,478 YoY organic impressions.",
@@ -158,6 +162,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Lupi Docs & Designs",
     slug: "lupi-docs",
+    headline: "a publishing website for a boutique book studio",
     clientName: "Lupi Docs & Designs",
     category: "Publishing",
     summary: "Clean, professional site for a boutique book publishing company.",
@@ -203,6 +208,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Wrapped Up Moving",
     slug: "wrapped-up-moving",
+    headline: "a Kansas City moving website and ad system that booked 95 jobs",
     clientName: "Wrapped Up Moving",
     category: "Home Services",
     summary:
@@ -234,6 +240,7 @@ export const projects: ProjectItem[] = [
   {
     title: "ZJ Carpentry & More",
     slug: "zj-carpentry-and-more",
+    headline: "a deck and remodeling contractor website for Kansas City",
     clientName: "ZJ Carpentry & More",
     category: "Home Services",
     summary: "Craftsmanship-focused website for a Kansas City deck and remodeling contractor.",
@@ -252,6 +259,7 @@ export const projects: ProjectItem[] = [
   {
     title: "Blue River Home Care",
     slug: "blue-river-home-care",
+    headline: "a Belton home care website built around free consultations",
     clientName: "Blue River Home Care",
     category: "Home Services",
     summary: "Belton home care website built around free consultations, family guides, and eight local service-area pages.",
@@ -275,6 +283,7 @@ export const projects: ProjectItem[] = [
   {
     title: "ACS Painting KC",
     slug: "acs-painting-kc",
+    headline: "a Northland painting website built for fast estimate requests",
     clientName: "ACS Painting KC",
     category: "Home Services",
     summary: "Woman-owned Northland painting company website built around real project proof, verified credentials, and fast estimate requests.",

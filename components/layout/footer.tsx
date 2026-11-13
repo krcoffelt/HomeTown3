@@ -29,9 +29,9 @@ const columns = [
     title: "Local",
     links: [
       { href: "/locations", label: "Service areas" },
-      { href: "/locations/leawood-ks", label: "Leawood" },
-      { href: "/industries/restaurant-website-design-kansas-city", label: "Restaurants" },
-      { href: "/industries/construction-website-design-kansas-city", label: "Contractors" }
+      { href: "/industries/home-services-website-design-kansas-city", label: "Home services" },
+      { href: "/industries/construction-website-design-kansas-city", label: "Contractors" },
+      { href: "/industries/restaurant-website-design-kansas-city", label: "Restaurants" }
     ]
   }
 ];

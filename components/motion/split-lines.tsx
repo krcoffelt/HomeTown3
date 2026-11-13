@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils/cn";
-import type { CSSProperties, ElementType, ReactNode } from "react";
+import { Fragment, type CSSProperties, type ElementType, type ReactNode } from "react";
 
 interface SplitLinesProps {
   lines: ReactNode[];
@@ -25,9 +25,13 @@ export function SplitLines({ lines, as: Tag = "h2", className, lineClassName, tr
       style={{ "--line-delay": `${delayMs}ms` } as CSSProperties}
     >
       {lines.map((line, index) => (
-        <span key={index} className={cn("line-mask", lineClassName)}>
-          <span style={{ "--line-index": index } as CSSProperties}>{line}</span>
-        </span>
+        <Fragment key={index}>
+          {/* Whitespace between block lines keeps extracted heading text readable ("Kansas City marketing", not "Kansas Citymarketing"). */}
+          {index > 0 ? " " : null}
+          <span className={cn("line-mask", lineClassName)}>
+            <span style={{ "--line-index": index } as CSSProperties}>{line}</span>
+          </span>
+        </Fragment>
       ))}
     </Tag>
   );

@@ -24,6 +24,8 @@ export interface ProjectItem {
   title: string;
   slug: string;
   clientName: string;
+  /** Case-study H1 second line; keeps each case study heading specific. */
+  headline?: string;
   category: ProjectCategory;
   summary: string;
   description: string;

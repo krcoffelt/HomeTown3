@@ -129,19 +129,13 @@ describe("structured data helpers", () => {
     expect(schema.description).toContain("website design");
   });
 
-  it("adds entity knowledge, service areas, and a non-priced service catalog to organization schema", () => {
+  it("adds entity knowledge and service areas to organization schema", () => {
     const schema = organizationSchema();
 
     expect(schema.knowsAbout).toEqual(expect.arrayContaining(["Kansas City website design", "local SEO"]));
     expect(schema.areaServed).toEqual(expect.arrayContaining([{ "@type": "AdministrativeArea", name: "Leawood, KS" }]));
-    expect(schema.hasOfferCatalog.itemListElement).toEqual(
-      expect.arrayContaining([
-        expect.objectContaining({
-          "@type": "Offer",
-          description: expect.stringContaining("website")
-        })
-      ])
-    );
+    // The service catalog is published once, on the ProfessionalService entity.
+    expect(schema).not.toHaveProperty("hasOfferCatalog");
     expect(schema.sameAs).toContain("https://www.designrush.com/agency/profile/hometown-marketing-agency");
   });
 
@@ -151,6 +145,14 @@ describe("structured data helpers", () => {
     expect(schema["@type"]).toBe("ProfessionalService");
     expect(schema.knowsAbout).toEqual(expect.arrayContaining(["restaurant website design", "contractor website design"]));
     expect(schema.hasOfferCatalog.name).toBe("Hometown Marketing Agency services");
+    expect(schema.hasOfferCatalog.itemListElement).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          "@type": "Offer",
+          description: expect.stringContaining("website")
+        })
+      ])
+    );
     expect(schema.sameAs).toContain("https://www.designrush.com/agency/profile/hometown-marketing-agency");
   });
 
@@ -225,7 +227,7 @@ describe("sitemaps", () => {
   it.each(["blue-river-home-care", "acs-painting-kc"])("publishes %s with its screenshot set in the sitemaps", (slug) => {
     const project = projects.find((item) => item.slug === slug)!;
     const url = `${site.url}/case-studies/${slug}`;
-    expect(getPagesSitemapXml()).toContain(url);
+    expect(getPagesSitemapXml()).not.toContain(url);
     expect(getContentSitemapXml()).toContain(url);
     expect(project.problem && project.solution && project.result).toBeTruthy();
     expect(project.galleryImages).toHaveLength(4);
