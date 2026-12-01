@@ -1,0 +1,161 @@
+Landing Page vs. Homepage: Where Should Your Google Ads Send People?
+
+Send Google Ads visitors to the page that best answers their search and makes the next step clear. Your homepage can work for a broad or branded search. A focused service page often fits a specific job. Build a dedicated campaign landing page when the existing site cannot clearly support the offer, audience, or action.
+
+A homeowner searches for cabinet painting, clicks an ad about cabinet refinishing, and arrives at a page introducing every service your company offers. The information may be somewhere on the site, but the visitor has to find it again.
+
+Before paying for more clicks, check where those clicks go. The landing page vs. homepage decision starts with the customer’s question and the page’s ability to answer it.
+
+In this article
+
+Understand the three page options
+
+Choose a destination for the search
+
+Carry the ad’s promise onto the page
+
+Show relevant proof and an understandable next step
+
+Test the page before sending traffic
+
+Measure qualified inquiries
+
+Use the landing-page checklist
+
+A landing page is the destination—not necessarily a separate website
+
+In the context of an ad, a landing page is the page someone reaches after clicking. That destination could be your homepage, an existing service page, or a page created specifically for the campaign.
+
+Your homepage introduces the business. It may need to serve returning customers, job seekers, people researching your team, and prospects interested in different services. That makes a good homepage useful, but it can also give a specific ad visitor several decisions to make before finding the right information.
+
+A service page explains one offer in more detail. A cabinet painting page, for example, can cover suitable surfaces, preparation, finish options, project examples, service area, and estimate requests. It can support both organic visitors and an appropriate paid campaign.
+
+A dedicated campaign page gives you control over the message and next step for a particular offer or audience. That flexibility is useful when you need it. A new URL alone does not make a page a better destination.
+
+Choose the page that fits the reason someone clicked
+
+Start with the search theme, the ad’s promise, and the action you want the visitor to take. Then compare those with the pages you already have.
+
+A practical starting point for local service businesses
+
+ | What the visitor wants | Page to consider | What to check
+
+ | Your company by name | Homepage | Does it identify the business and make the expected contact or service easy to reach?
+
+ | One specific service | Relevant service page | Does it explain that exact service, coverage, proof, and next step?
+
+ | A distinct campaign offer | Dedicated landing page | Can the offer and its conditions be explained clearly without conflicting with the rest of the site?
+
+ | Several services to compare | Relevant overview or homepage | Can the visitor choose a service without sorting through unrelated information?
+
+These are starting points, not automatic rules. A business offering one narrow service may have a homepage that answers the search completely. A large service page may need focused improvements before it is ready for an ad campaign.
+
+For a hypothetical Kansas City moving company, “apartment movers” and “office movers” involve different questions. The same generic introduction may leave both audiences wanting more. Clear existing service pages could solve that problem without building a separate campaign site.
+
+If your current page already does the job, improve and test it before commissioning a new one. If the offer is buried or the platform prevents the changes you need, a dedicated page becomes more reasonable.
+
+Make the first screen finish the promise in the ad
+
+Write down what the visitor believes they will find after clicking. Does the first screen confirm it?
+
+For a cabinet painting search, a clear heading naming cabinet painting is more useful than a slogan that could describe any home-service company. Nearby copy should explain who the service fits, where it is available, and how to start a conversation.
+
+If the ad promotes an estimate, the page should explain how to request one. If the business only serves part of the metro, the page and campaign targeting should reflect that actual coverage. A list of city names cannot compensate for advertising work you do not take.
+
+ACS Painting KC’s cabinet painting page identifies the service and places estimate and phone options beside the explanation. Website screenshot; painting work by ACS Painting KC. See the website case study. (https://hometownkc.agency/case-studies/acs-painting-kc)
+
+On the ACS Painting KC website we built, the cabinet painting and refinishing page names the service directly. The introduction explains the option of changing the finish while keeping suitable cabinets, counters, and layout. Estimate and phone options sit next to that explanation.
+
+This is an example of message clarity on an existing service page. It is not evidence that the page has run in a Google Ads campaign or achieved a particular conversion rate.
+
+Google describes landing-page experience as how relevant and useful the destination is to someone clicking an ad. Its Quality Score guidance (https://support.google.com/google-ads/answer/6167118?hl=en) treats the reported score as a diagnostic tool. Use it to investigate problems alongside business results; do not make a higher score the goal of the campaign.
+
+Answer the questions that come before the inquiry
+
+Once a visitor recognizes the service, they still need to decide whether contacting you makes sense. Give them enough information to judge fit.
+
+For a local service business, that often means explaining what the job includes, what happens during the work, which areas you serve, and what a customer should expect next. Use real project examples and accurately attributed reviews where you have permission. Put relevant proof near the claim it supports.
+
+A cabinet painting visitor may need to understand preparation and finish options. A moving customer may need to know which move types you handle. The right details depend on the job; a generic wall of testimonials cannot answer every question.
+
+Make the action and follow-up understandable
+
+Use a primary action that describes what happens: “Request an estimate,” “Book a consultation,” or another step the business actually offers. A phone option can support the same goal for someone who prefers to talk.
+
+Ask for the information needed to route and qualify the inquiry. Each required field should have a purpose. Removing every project question may increase submissions while leaving the team with less useful information; demanding a full specification can make the first contact feel like homework.
+
+The ACS Painting KC estimate page explains the follow-up process beside the form. This is an existing website example, not a measured advertising result.
+
+The ACS estimate page shows required and optional contact fields, a contact preference, and an explanation of what follows. That helps a visitor understand the commitment before submitting.
+
+Your process may differ. Describe it accurately, including response expectations your team can meet. For more on connecting the page’s message and actions, see our approach to conversion-focused website design (https://hometownkc.agency/services/website-design).
+
+Test the actual route from click to inquiry
+
+Open the intended destination on your phone. Follow the route from the opening message to the contact action. Can you read the offer, inspect the proof, and complete the next step without getting stuck?
+
+Check image loading, form labels, required fields, validation messages, and confirmation text. Make sure consent banners, chat tools, and sticky buttons do not cover the form or phone number. Keep useful navigation available where it helps people check credibility or understand the service; removing every link is not a universal requirement.
+
+Test submissions through an agreed process so the business recognizes test records. Confirm that the inquiry reaches the person responsible for responding. A thank-you message on screen is not enough if the lead never arrives.
+
+Also check what analytics record. A form button can be clicked before validation succeeds, and a thank-you page might be visited again. Ask the person managing measurement to verify that a successful submission is counted correctly and not duplicated.
+
+Judge the destination by qualified inquiries, not just more forms
+
+A useful Google Ads landing page helps the right people take a meaningful next step. Keep those stages separate in reporting: a button click, a completed form, a qualified inquiry, and a booked job are different events.
+
+For example, imagine two pages receiving 100 comparable visits each. Page A produces 10 inquiries, with 2 qualifying for the work you want. Page B produces 6 inquiries, with 4 qualifying. The second page has a lower form-submission rate but a higher qualified-inquiry rate. This is an illustration, not client data or a statistically conclusive test.
+
+Google supports different conversion-tracking methods (https://support.google.com/google-ads/answer/1722054?hl=en) for website actions, calls, and offline outcomes. Choose measurement that reflects what you need to know. A tap on a phone number does not establish that a call connected or became a customer.
+
+When comparing a homepage with a service or campaign page, keep the traffic and offer as comparable as possible. Different searches, devices, service areas, budgets, and seasons can change the result. Small samples are a reason to keep learning, not to declare a winner immediately.
+
+If you also need to decide how much traffic you can responsibly fund, use our Google Ads budget guide for Kansas City small businesses (https://hometownkc.agency/google-ads-kansas-city-small-business-budget-guide).
+
+A landing-page checklist before you buy more traffic
+
+Review one search theme and one destination
+
+The first screen names the service or offer the visitor expected.
+
+The page explains who the service fits and where it is available.
+
+Project examples, reviews, and qualifications are relevant and verifiable.
+
+The visitor can find answers to the questions that affect their decision.
+
+The primary action clearly describes the next step.
+
+Required fields collect information the team will use.
+
+The mobile contact path works without obstructive overlays.
+
+Successful inquiries reach the right person and receive a clear confirmation.
+
+Tracking distinguishes diagnostic clicks from completed actions.
+
+Someone reviews lead quality and feeds that information back into campaign decisions.
+
+If the page fails a basic usability or delivery check, repair that first. If it works but does not explain the searched-for service, improve the relevant service page or build a focused destination. A new design is useful when it solves a specific problem in that path.
+
+Unsure where your ads should send people?
+
+Hometown’s Google Ads management (https://hometownkc.agency/services/google-ads-management) connects targeting, the destination page, and lead-quality feedback. Request a free marketing audit (https://hometownkc.agency/contact#form) to review the offer, page, tracking, and inquiry path before deciding what to change.
+
+Common landing-page questions
+
+Can I use my homepage for Google Ads?
+
+Yes, when it clearly answers the search and supports the intended action. A branded or broad business search may fit. For a specific service, compare the homepage with the relevant service page before choosing.
+
+Do I need a separate landing page for every keyword?
+
+No. Closely related searches can share a page when they involve the same service, audience, and next step. Separate destinations make sense when the customer needs or offer are meaningfully different.
+
+Does a dedicated landing page always convert better?
+
+No. The outcome depends on the offer, traffic, page quality, and follow-up. A useful existing service page may be the better starting point. Test the destination and review qualified inquiries.
+
+Should a landing page have navigation?
+
+Keep the main action clear and consider which links help someone make a decision. There is no single navigation rule for every business. A focused page still needs to be credible, understandable, and usable.

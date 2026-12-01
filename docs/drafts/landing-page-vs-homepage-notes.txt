@@ -1,0 +1,81 @@
+LANDING PAGE VS. HOMEPAGE — EDITORIAL NOTES
+Prepared December 1, 2026. Full draft, not published.
+
+Files:
+- docs/drafts/landing-page-vs-homepage-article.html: formatted article with two existing client website screenshots, captions, internal links, checklist, and FAQs.
+- docs/drafts/landing-page-vs-homepage-article.txt: plain-text copy with link destinations.
+- output/article-plan-2026-12-01/se-ranking-evidence.json: complete research tool responses.
+
+Proposed URL: /landing-page-vs-homepage-google-ads
+SEO title: Landing Page vs. Homepage for Google Ads
+Primary informational query: landing page vs homepage.
+Supporting queries: google ads landing page; google ads landing page best practices; landing page for service business; service business landing page; landing page checklist.
+Do not treat all these as equally central or repeat them mechanically.
+
+SE Ranking data_getkeywordsmetrics, source us, retrieved December 1, 2026:
+- landing page vs homepage: estimated monthly volume 260; difficulty 24.
+- google ads landing page: 90; difficulty 50.
+- landing page checklist: 30; difficulty 11.
+- landing page for service business: 10; difficulty 36.
+- service business landing page: 10; difficulty 38.
+- google ads landing page best practices: 10; difficulty 36.
+- why is my website not generating leads: 30; difficulty 6; adjacent diagnostic intent, not the main target here.
+- contractor landing page: no data returned.
+These are national vendor estimates, not local Kansas City counts or traffic forecasts. Related volumes overlap and must not be summed into a unique audience. No-data rows are unknown, not zero. This topic does not establish the older August-plan gate of 100 Kansas City searches or 500 national plus relevant GSC evidence.
+
+Current tracked context: project 12051554, November 24–December 1 range.
+Latest observations December 1, 2026:
+- google ads management kansas city: desktop position 8; absent from returned mobile keyword set.
+- google ads agency kansas city: desktop 7; absent from returned mobile keyword set.
+- google ads kansas city: desktop 17; mobile 6.
+- lead generation website kansas city: desktop 41; mobile 42.
+Engine 102283 uses Google USA engine 200; engine 102328 uses Google Mobile USA engine 1540, as verified in the prior engine catalogue. Current configurations both target 66213, Kansas, United States, English; Maps merging disabled. Depth is 100. These are ZIP-targeted organic rankings, not metro aggregates or Maps ranks.
+Landing-page histories may predate observations: Ads management desktop shows /services/google-ads-management dated November 20; Ads agency desktop shows that page dated November 27; Google Ads Kansas City desktop November 21 and mobile November 20. Do not claim the dated histories prove the exact winning URL on December 1.
+Position 0 in other rows means not found in tracked top 100. Missing keyword rows are not measured rank failures.
+No ranking baseline is claimed for the new informational phrases; no remote tracking settings changed.
+
+Why this topic:
+The existing Ads budget guide briefly discusses matching destinations to ads. This draft develops the distinct homepage-versus-service-page-versus-campaign-page decision, gives a worksheet/checklist, and separates conversion events from lead quality. The planned local-service landing-page topic in data/blog.ts remains unfulfilled.
+The previous contractor portfolio draft teaches project stories and photography. This article teaches paid-traffic destination selection. Neither replaces the other.
+Keep commercial Google Ads agency and management phrases assigned to /services/google-ads-management. Keep broad web-design commercial intent at /services/website-design. Keep the budget guide's budget/economics intent intact.
+The current local data/blog.ts and fetched public journal show the existing 12 articles; no new comparison article was found. Public web fetches may use cached content.
+
+Internal links in the draft:
+- ACS example -> /case-studies/acs-painting-kc
+- conversion-focused website design -> /services/website-design
+- Google Ads budget guide for Kansas City small businesses -> /google-ads-kansas-city-small-business-budget-guide
+- Google Ads management -> /services/google-ads-management
+- request a free marketing audit -> /contact#form
+
+Proposed inbound links when implementing:
+- /blog: add an article record and visible discovery link.
+- Existing Ads budget guide, landing-page section: “choose between a homepage and a focused landing page.”
+- Google Ads service page, landing-page readiness context: “where your ads should send visitors.”
+- Website-design service page, campaign readiness context if appropriate: “homepage vs. landing page for paid traffic.”
+Do not add links to the proposed route until it exists.
+
+Images:
+Two local images were visually inspected December 1. Both are website screenshots from the existing ACS Painting KC gallery, not new standalone job photographs.
+1. public/images/work/acs-painting-kc/services.jpg, 1440x1000.
+   Source/context: https://hometownkc.agency/case-studies/acs-painting-kc
+   Public asset: https://hometownkc.agency/images/work/acs-painting-kc/services.jpg
+   Alt and caption are included in HTML. Visible cabinet painting/refinishing heading, explanation, estimate and phone actions, and preparation photo.
+2. public/images/work/acs-painting-kc/contact.jpg, 1440x1000.
+   Source/context: same case study.
+   Public asset: https://hometownkc.agency/images/work/acs-painting-kc/contact.jpg
+   Alt and caption are included in HTML. Visible contact fields, preferences, and follow-up explanation.
+Hometown's website work is documented in the existing case study. Painting work belongs to ACS. Neither screenshot establishes paid campaign use or conversion performance, and the draft explicitly says so. Preserve existing portfolio usage; verify additional rights before extracting or repurposing underlying homeowner photos independently.
+No stock photography is necessary.
+
+Official sources checked December 1:
+https://support.google.com/google-ads/answer/6167118?hl=en
+Supports landing-page experience relevance/usefulness and Quality Score as a diagnostic rather than business KPI or auction input. The draft paraphrases narrowly.
+https://support.google.com/google-ads/answer/1722054?hl=en
+Supports distinct website, call, and offline conversion measurement methods. The draft does not prescribe unverified account-specific setup.
+The example comparing 100 visits, 10/6 inquiries, and 2/4 qualified inquiries is expressly hypothetical.
+
+Draft readiness:
+The HTML includes noindex/nofollow and a visible unpublished-draft label. It is a document under docs/drafts, not a live route.
+When authorized to implement, use the existing article layout, add metadata and accurate publication dates, BlogPosting/breadcrumb schema, matching visible FAQ content, blog discovery links, and sitemap/image coverage. Remove draft-only directives in the live implementation. Run npm run verify and inspect the full mobile form path.
+No live forms were submitted. No application code, pricing, tracking, or live content changed. No commit, push, or deploy was performed for this request. Existing unrelated local changes and ahead-of-remote commit were preserved.
+PROJECT_SPEC.md remains absent; current content-model and SEO rules guided the draft. Current no-public-prices guidance supersedes old price examples in the local skill.
