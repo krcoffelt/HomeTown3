@@ -52,6 +52,16 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
     ...(industry.slug === "construction-website-design-kansas-city" || industry.slug === "home-services-website-design-kansas-city"
       ? [
           {
+            label: industry.slug === "construction-website-design-kansas-city" ? "Contractor SEO in Kansas City" : "Home services SEO in Kansas City",
+            href: "/services/search-engine-optimization",
+            description: "Google Business Profile, local SEO, and service-page work that helps contractors and home-service teams show up when customers search."
+          },
+          {
+            label: "Local SEO checklist for Kansas City",
+            href: "/local-seo-checklist-kansas-city-small-businesses",
+            description: "The Google Business Profile, review, and service-page steps that drive map-pack visibility."
+          },
+          {
             label: "Noble Hardwoods website case study",
             href: "/case-studies/noble-hardwoods",
             description: "A Kansas City flooring website built around craftsmanship, local proof, service clarity, and detailed quote requests."

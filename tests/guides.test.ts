@@ -6,7 +6,7 @@ import { guidesBySlug } from "@/data/guides";
 import { industries } from "@/data/industries";
 import { locations } from "@/data/locations";
 import { projects } from "@/data/projects";
-import { services } from "@/data/services";
+import { allServices } from "@/data/services";
 import { site } from "@/data/site";
 import { coreRouteSeoEntries } from "@/lib/seo/routes";
 import { getContentSitemapXml, getImagesSitemapXml } from "@/lib/seo/sitemaps";
@@ -14,7 +14,7 @@ import { getContentSitemapXml, getImagesSitemapXml } from "@/lib/seo/sitemaps";
 const guides = Object.entries(guidesBySlug);
 const knownRoutes = new Set([
   ...coreRouteSeoEntries.map((entry) => entry.path),
-  ...services.map((service) => `/services/${service.slug}`),
+  ...allServices.map((service) => `/services/${service.slug}`),
   ...locations.map((location) => `/locations/${location.slug}`),
   ...industries.map((industry) => `/industries/${industry.slug}`),
   ...projects

@@ -52,6 +52,12 @@ export default async function LocationDetailPage({ params }: LocationPageProps) 
     notFound();
   }
 
+  const localServiceLabels: Record<string, string> = {
+    "website-design": "Website design",
+    "search-engine-optimization": "SEO services",
+    "google-ads-management": "Google Ads & PPC"
+  };
+
   const priorityServices = location.priorityServices
     .map((serviceSlug) => getServiceBySlug(serviceSlug))
     .filter((service): service is NonNullable<typeof service> => Boolean(service));
@@ -184,7 +190,7 @@ export default async function LocationDetailPage({ params }: LocationPageProps) 
                   <h3 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-foreground">{service.title}</h3>
                   <p className="mt-4 text-base leading-relaxed text-muted-foreground">{service.shortDescription}</p>
                   <div className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-foreground transition group-hover:text-accent">
-                    View service
+                    {localServiceLabels[service.slug] ?? service.title} in {location.city}
                     <ArrowRightIcon className="h-4 w-4" />
                   </div>
                 </Link>
@@ -196,7 +202,8 @@ export default async function LocationDetailPage({ params }: LocationPageProps) 
             {[
               { label: "Get a Free Marketing Audit", href: "#form" },
               { label: "View Website Work", href: "/work" },
-              { label: `Start a ${location.city} Project`, href: "#form" }
+              { label: `Start a ${location.city} Project`, href: "#form" },
+              { label: "Local SEO Checklist", href: "/local-seo-checklist-kansas-city-small-businesses" }
             ].map((link) => (
               <Link
                 key={link.label}

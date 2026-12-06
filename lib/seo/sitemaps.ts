@@ -1,7 +1,7 @@
 import { articlePhotography } from "@/data/article-photography";
 import { locations } from "@/data/locations";
 import { projects } from "@/data/projects";
-import { services } from "@/data/services";
+import { allServices as services } from "@/data/services";
 import { site } from "@/data/site";
 import { industries } from "@/data/industries";
 import { blogPosts } from "@/data/blog";

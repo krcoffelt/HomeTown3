@@ -2,7 +2,7 @@ import { blogPosts } from "@/data/blog";
 import { industries } from "@/data/industries";
 import { locations } from "@/data/locations";
 import { projects } from "@/data/projects";
-import { services } from "@/data/services";
+import { allServices as services } from "@/data/services";
 import { site } from "@/data/site";
 
 function absoluteUrl(path: string) {

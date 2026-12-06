@@ -347,7 +347,7 @@ export const locations: LocationItem[] = [
       "Custom websites, SEO, ads, and creative built for Overland Park businesses that need a stronger first impression, better local visibility, and more qualified leads.",
     seoTitle: "Website Design Overland Park KS",
     seoDescription:
-      "Website design in Overland Park KS for small businesses that need a better website, stronger SEO, paid ads, and more qualified local leads.",
+      "Website design, SEO services, and Google Ads management in Overland Park KS\u2014a local marketing agency focused on qualified leads and clear tracking.",
     introTitle: "How we help Overland Park businesses compete better online.",
     introDescription:
       "Overland Park businesses are competing in a polished, crowded market. If the website feels dated or the messaging feels generic, trust drops fast. Hometown helps businesses show up with a cleaner brand presence, stronger local visibility, and a marketing system that feels more established from the first click.",
@@ -369,6 +369,20 @@ export const locations: LocationItem[] = [
         body:
           "Overland Park customers often compare several providers before they call. The website has to explain the offer quickly, look credible on mobile, and make the next step easy.",
         items: ["Professional first impression", "Service pages for comparison shoppers", "Lead paths for calls and quote requests"]
+      },
+      {
+        eyebrow: "Local SEO Overland Park",
+        title: "SEO services for Overland Park businesses competing on page one.",
+        body:
+          "Overland Park searches are crowded with agencies, franchises, and established competitors. Local SEO here means tight service pages, a complete Google Business Profile, steady reviews, and proof that you actually work in Johnson County.",
+        items: ["Local SEO and Google Business Profile for Overland Park", "Service pages built for Overland Park search intent", "Rankings and lead tracking you can verify"]
+      },
+      {
+        eyebrow: "Google Ads Overland Park",
+        title: "Google Ads and PPC management for Overland Park leads.",
+        body:
+          "When an Overland Park business needs calls this month, paid search can fill the gap while SEO builds. We manage Google Ads and PPC campaigns around tight local targeting, negative keywords, and landing pages that convert.",
+        items: ["PPC management for Overland Park service areas", "Call and form conversion tracking", "A marketing agency in Overland Park that reports on leads, not clicks"]
       }
     ],
     priorityServices: ["website-design", "google-ads-management", "search-engine-optimization"],
@@ -391,7 +405,7 @@ export const locations: LocationItem[] = [
     ],
     relatedProjectSlugs: ["plate-kc", "wrapped-up-moving", "zj-carpentry-and-more"],
     ctaLabel: "Get a Free Marketing Audit",
-    updatedAt: "2026-05-22"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Olathe",
@@ -403,7 +417,7 @@ export const locations: LocationItem[] = [
       "Hometown helps Olathe businesses with custom websites, cleaner messaging, local SEO, and campaigns built to turn interest into leads.",
     seoTitle: "Website Design Olathe KS",
     seoDescription:
-      "Website design in Olathe KS for businesses that need stronger websites, cleaner messaging, local SEO, and better lead flow.",
+      "Website design, local SEO, and Google Ads management in Olathe KS\u2014a marketing agency for service businesses that need more calls and quote requests.",
     introTitle: "Practical marketing for Olathe businesses that need momentum.",
     introDescription:
       "A lot of Olathe businesses do not need more complicated marketing. They need a clearer website, stronger local visibility, and a cleaner path from attention to inquiry. That is where Hometown focuses the work.",
@@ -425,6 +439,20 @@ export const locations: LocationItem[] = [
         body:
           "Olathe businesses usually need practical lead flow more than complicated campaigns. The site should show services, trust, and contact options without making customers hunt.",
         items: ["Quote-focused layouts", "Home-service proof", "Local SEO structure for Olathe searches"]
+      },
+      {
+        eyebrow: "Local SEO Olathe",
+        title: "SEO services that help Olathe customers find you first.",
+        body:
+          "Many Olathe searches are for home services and trades where the map pack decides who gets the call. We pair Olathe service pages with Google Business Profile work, reviews, and citations so the site and profile support each other.",
+        items: ["Local SEO and Google Business Profile for Olathe", "Service-area pages that match how Olathe customers search", "Ranking reports tied to calls and quote requests"]
+      },
+      {
+        eyebrow: "Google Ads Olathe",
+        title: "Google Ads management for Olathe service businesses.",
+        body:
+          "Paid search works well in Olathe when the campaign is tied to real service areas and a quote-focused landing page. We set up and manage Google Ads around the jobs you want more of.",
+        items: ["Google Ads management for Olathe and nearby Johnson County", "Budget control and negative keywords", "An Olathe marketing agency that tracks real leads"]
       }
     ],
     priorityServices: ["website-design", "search-engine-optimization", "google-ads-management"],
@@ -447,7 +475,7 @@ export const locations: LocationItem[] = [
     ],
     relatedProjectSlugs: ["wrapped-up-moving", "zj-carpentry-and-more", "lupi-docs"],
     ctaLabel: "Get a Free Marketing Audit",
-    updatedAt: "2026-05-22"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Leawood",
@@ -459,7 +487,7 @@ export const locations: LocationItem[] = [
       "From conversion-focused websites to SEO, paid ads, and lead tracking, Hometown helps Leawood businesses create a clearer path from search to inquiry.",
     seoTitle: "Website Design Leawood KS",
     seoDescription:
-      "Website design in Leawood KS for businesses that need premium web design, SEO, paid ads, stronger trust, and clearer lead tracking.",
+      "Website design, SEO, and Google Ads management in Leawood KS\u2014a marketing agency for brands where premium presentation and trust carry weight.",
     introTitle: "A stronger presentation matters in Leawood.",
     introDescription:
       "In Leawood, the first impression has to feel polished. If the brand looks inconsistent or the website feels dated, that can quietly cost trust. Hometown helps businesses tighten the presentation and pair that polish with lead-focused strategy, local search clarity, and proof from relevant Kansas City-area work including Plate KC.",
@@ -481,6 +509,20 @@ export const locations: LocationItem[] = [
         body:
           "Leawood prospects expect a polished first impression. The website needs to support premium positioning while still making services, proof, and contact clear for searches like website design Leawood KS, Leawood web design, and website designer Leawood. Plate KC gives this page local restaurant and hospitality proof without needing a separate overlapping Leawood restaurant page.",
         items: ["Premium visual direction", "Brand and website alignment", "Plate KC and local proof sections", "Clear contact paths for Leawood buyers"]
+      },
+      {
+        eyebrow: "SEO Leawood",
+        title: "SEO services for Leawood brands that need to be found and trusted.",
+        body:
+          "Leawood buyers often research several providers before reaching out. Local SEO keeps your business visible during that research with a strong Google Business Profile, credible service pages, and reviews that match the premium experience.",
+        items: ["Local SEO and Google Business Profile for Leawood", "Service pages that support premium positioning", "Search visibility measured against real inquiries"]
+      },
+      {
+        eyebrow: "Google Ads Leawood",
+        title: "Google Ads management that fits a premium Leawood brand.",
+        body:
+          "Paid search for Leawood businesses should attract the right customer, not just the cheapest click. We build Google Ads campaigns with careful keyword selection, polished ad copy, and landing pages that match the brand.",
+        items: ["Google Ads management for Leawood and south Johnson County", "Brand-appropriate ad copy and landing pages", "A Leawood marketing agency partner with clear reporting"]
       }
     ],
     priorityServices: ["website-design", "search-engine-optimization", "google-ads-management"],
@@ -508,7 +550,7 @@ export const locations: LocationItem[] = [
     ],
     relatedProjectSlugs: ["plate-kc", "lupi-docs", "voxwhite"],
     ctaLabel: "Get a Free Marketing Audit",
-    updatedAt: "2026-08-03"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Lenexa",
@@ -520,7 +562,7 @@ export const locations: LocationItem[] = [
       "Hometown builds websites, SEO systems, and campaigns for Lenexa businesses that want to look professional, get found, and make it easier for customers to reach out.",
     seoTitle: "Website Design Lenexa KS",
     seoDescription:
-      "Website design in Lenexa KS for businesses that need clearer websites, stronger local SEO, better visibility, and a cleaner lead path.",
+      "Website design, local SEO services, and Google Ads management in Lenexa KS\u2014a marketing agency focused on clear local visibility and lead flow.",
     introTitle: "Clearer marketing for businesses that need to be easy to find and easy to trust.",
     introDescription:
       "For many Lenexa businesses, the issue is not effort. It is clarity. The website may feel outdated, the messaging may be vague, or the local visibility may be weaker than it should be. Hometown helps fix those gaps with cleaner strategy and tighter execution.",
@@ -542,6 +584,20 @@ export const locations: LocationItem[] = [
         body:
           "Lenexa businesses need websites that help people understand the offer, trust the company, and reach out without friction. Local SEO structure supports that work.",
         items: ["Local service-page structure", "Clearer messaging", "Contact paths for mobile visitors"]
+      },
+      {
+        eyebrow: "Local SEO Lenexa",
+        title: "SEO services that build steady local visibility in Lenexa.",
+        body:
+          "Lenexa businesses often serve both residential and commercial customers across western Johnson County. Local SEO in Lenexa means clear service pages, an accurate Google Business Profile, and content that reflects where you actually work.",
+        items: ["Local SEO and Google Business Profile for Lenexa", "Service and service-area page structure", "Ranking and conversion reporting"]
+      },
+      {
+        eyebrow: "Google Ads Lenexa",
+        title: "Google Ads and PPC for Lenexa companies that need leads now.",
+        body:
+          "When organic visibility is still building, Google Ads can bring in Lenexa leads quickly. We manage PPC campaigns with local targeting, call tracking, and clear budgets.",
+        items: ["PPC management for Lenexa service areas", "Call, form, and quote tracking", "A Lenexa marketing agency without the bloated retainer"]
       }
     ],
     priorityServices: ["website-design", "search-engine-optimization", "google-ads-management"],
@@ -564,7 +620,7 @@ export const locations: LocationItem[] = [
     ],
     relatedProjectSlugs: ["zj-carpentry-and-more", "wrapped-up-moving", "lupi-docs"],
     ctaLabel: "Get a Free Marketing Audit",
-    updatedAt: "2026-06-22"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Shawnee",
@@ -576,7 +632,7 @@ export const locations: LocationItem[] = [
       "Hometown works with Shawnee businesses that need a stronger custom website, better messaging, and practical marketing built to generate real leads.",
     seoTitle: "Website Design Shawnee KS",
     seoDescription:
-      "Website design in Shawnee KS for businesses that need a stronger website, better messaging, local SEO, and an honest lead-focused approach.",
+      "Website design, local SEO services, and Google Ads management in Shawnee KS\u2014an honest, lead-focused marketing agency for owner-led businesses.",
     introTitle: "A more personal, practical approach for Shawnee businesses.",
     introDescription:
       "A lot of Shawnee businesses do not want a bloated agency relationship. They want sharper work, clearer communication, and marketing that actually helps. Hometown was built for exactly that kind of business owner.",
@@ -598,6 +654,20 @@ export const locations: LocationItem[] = [
         body:
           "Shawnee businesses often need a sharper site without a heavy agency process. The work focuses on credibility, clear services, and easy next steps.",
         items: ["Conversion-focused custom websites", "Owner-led business positioning", "Simple calls and quote-request paths"]
+      },
+      {
+        eyebrow: "Local SEO Shawnee",
+        title: "SEO services for Shawnee businesses that rely on local word of mouth.",
+        body:
+          "Shawnee customers still check Google before they call a referral. Local SEO makes sure they find a complete Google Business Profile, recent reviews, and a website that confirms you serve Shawnee.",
+        items: ["Local SEO and Google Business Profile for Shawnee KS", "Clear service pages and local proof", "Simple reporting on rankings and leads"]
+      },
+      {
+        eyebrow: "Google Ads Shawnee",
+        title: "Google Ads management sized for Shawnee owner-led businesses.",
+        body:
+          "Not every Shawnee business needs a big ad budget. We run focused Google Ads campaigns on the services and areas that pay off, and stop spend that isn't producing calls.",
+        items: ["Google Ads management for Shawnee and nearby cities", "Right-sized budgets and tight targeting", "A Shawnee marketing agency that answers to real leads"]
       }
     ],
     priorityServices: ["website-design", "search-engine-optimization", "google-ads-management"],
@@ -620,7 +690,7 @@ export const locations: LocationItem[] = [
     ],
     relatedProjectSlugs: ["wrapped-up-moving", "zj-carpentry-and-more", "lupi-docs"],
     ctaLabel: "Get a Free Marketing Audit",
-    updatedAt: "2026-05-22"
+    updatedAt: "2026-12-06"
   }
 ];
 

@@ -35,11 +35,18 @@ export const industries: IndustryItem[] = [
         items: ["Call and form paths", "Trust signals", "Before-and-after proof", "Mobile-first layouts"]
       },
       {
-        eyebrow: "Kansas City Contractor SEO",
-        title: "Contractor web design Kansas City searches need proof, services, and location clarity.",
+        eyebrow: "Contractor Web Design",
+        title: "Web design for construction companies that sells the next project.",
         body:
-          "Contractor web design Kansas City, contractor website design Kansas City, contractor SEO Kansas City, website design for construction company, and construction website design Kansas City searches need trade-specific language, project proof, and internal links to relevant work.",
-        items: ["Contractor website design Kansas City copy", "Construction website design Kansas City headings", "Contractor SEO and quote-flow language", "Noble Hardwoods and ZJ Carpentry project proof"]
+          "Homeowners and property managers judge a construction company by its finished work. We organize the site around your trades, real project photos, and the areas you serve, so the right customers see proof before they request an estimate.",
+        items: ["Trade-specific service pages", "Project galleries with real photos", "Service-area clarity across Kansas City", "Proof from Noble Hardwoods and ZJ Carpentry builds"]
+      },
+      {
+        eyebrow: "Contractor SEO Kansas City",
+        title: "SEO for contractors who want more estimate requests from Google.",
+        body:
+          "Contractor SEO in Kansas City is mostly a local game: a complete Google Business Profile, steady reviews, one strong page per service, and project pages that show where you work. We build the site with that structure and can manage the ongoing SEO.",
+        items: ["Google Business Profile and reviews", "Service and project pages Google can understand", "Local citations and NAP consistency", "Ranking and estimate-request tracking"]
       }
     ],
     faqItems: [
@@ -64,7 +71,7 @@ export const industries: IndustryItem[] = [
           "Contractor web design needs to show project proof quickly, explain service lines clearly, build trust with homeowners, and make estimate requests easy from mobile devices."
       }
     ],
-    updatedAt: "2026-10-29"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Home Services Website Design Kansas City",
@@ -78,6 +85,7 @@ export const industries: IndustryItem[] = [
     primaryKeyword: "home services website design Kansas City",
     secondaryKeywords: [
       "home service website design Kansas City",
+      "home services seo Kansas City",
       "website design for service businesses",
       "local service business website design",
       "service business website design",
@@ -101,11 +109,18 @@ export const industries: IndustryItem[] = [
         items: ["Service pages", "City relevance", "Project proof", "Phone and form tracking"]
       },
       {
-        eyebrow: "Website Design for Service Businesses",
-        title: "The page should support movers, remodelers, cleaners, HVAC companies, and other local service teams.",
+        eyebrow: "HVAC, Plumbing, and Trades",
+        title: "Website design for HVAC companies, movers, remodelers, and other local service teams.",
         body:
-          "The strongest home-service websites organize proof around the jobs customers need done. Clear service sections, real photos, local language, and quote paths help this page support home service website design Kansas City, home services website design Kansas City, HVAC website design Kansas City as a secondary term, service business website design, and contractor website intent without creating thin trade-specific pages.",
-        items: ["Local service business website design", "Flooring and contractor project proof", "Quote request CTAs", "Links to contractor and website design strategy"]
+          "Whether you run an HVAC company, a moving crew, or a cleaning business, customers want the same things: proof you do good work, confirmation you serve their area, and a fast way to book or call. We organize the site around the jobs you want more of.",
+        items: ["HVAC and trade service pages", "Real project and crew photos", "Click-to-call and quote request paths", "Emergency and seasonal service messaging"]
+      },
+      {
+        eyebrow: "Home Services SEO Kansas City",
+        title: "Home services SEO that puts you in the map pack and on page one.",
+        body:
+          "Most home-service searches in Kansas City show the map pack first. We connect your website to a complete Google Business Profile, review requests, and service-area pages so both the profile and the site rank for the jobs you want.",
+        items: ["Google Business Profile optimization", "Service and service-area page structure", "Review and citation building", "Call and form tracking by source"]
       }
     ],
     faqItems: [
@@ -125,7 +140,7 @@ export const industries: IndustryItem[] = [
           "Yes. Real project photos are usually one of the strongest trust signals for home-service websites."
       }
     ],
-    updatedAt: "2026-10-29"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Restaurant Website Design Kansas City",

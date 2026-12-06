@@ -58,11 +58,6 @@ const nextConfig: NextConfig = {
         permanent: true
       },
       {
-        source: "/services/website-redesign",
-        destination: "/services/website-design",
-        permanent: true
-      },
-      {
         source: "/services/social-media-management",
         destination: "/services/google-ads-management",
         permanent: true

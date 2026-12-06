@@ -5,7 +5,7 @@ import { blogPosts, plannedBlogTopics } from "@/data/blog";
 import { industries } from "@/data/industries";
 import { locations } from "@/data/locations";
 import { projects } from "@/data/projects";
-import { services } from "@/data/services";
+import { allServices, services } from "@/data/services";
 import { site } from "@/data/site";
 import { coreRouteSeoEntries } from "@/lib/seo/routes";
 
@@ -38,7 +38,7 @@ function parseKeywordMonitoringRows() {
   };
 }
 
-const serviceRoutes = services.map((service) => `/services/${service.slug}`);
+const serviceRoutes = allServices.map((service) => `/services/${service.slug}`);
 const locationRoutes = locations.map((location) => `/locations/${location.slug}`);
 const industryRoutes = industries.map((industry) => `/industries/${industry.slug}`);
 const caseStudyRoutes = projects
@@ -97,7 +97,7 @@ describe("priority SEO routes", () => {
 
 describe("required SEO fields", () => {
   it("requires service SEO fields", () => {
-    for (const service of services) {
+    for (const service of allServices) {
       expect(service.seoTitle, `${service.slug} seoTitle`).toBeTruthy();
       expect(service.seoDescription, `${service.slug} seoDescription`).toBeTruthy();
       expect(`${service.seoTitle} | ${site.brand.seoName}`.length, `${service.slug} rendered title length`).toBeLessThanOrEqual(60);

@@ -13,7 +13,7 @@ import { Reveal } from "@/components/ui/reveal";
 import { ArrowUpRightIcon } from "@/components/ui/site-icons";
 import { locations } from "@/data/locations";
 import { getProjectBySlug } from "@/data/projects";
-import { getServiceBySlug, services } from "@/data/services";
+import { allServices, getServiceBySlug } from "@/data/services";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { getServiceShareImage } from "@/lib/seo/routes";
 import { breadcrumbSchema, faqItemsSchema, serviceSchema, webPageSchema } from "@/lib/seo/schema";
@@ -23,7 +23,7 @@ interface ServicePageProps {
 }
 
 export async function generateStaticParams() {
-  return services.map((service) => ({ slug: service.slug }));
+  return allServices.map((service) => ({ slug: service.slug }));
 }
 
 export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {

@@ -1,5 +1,5 @@
 import { permanentRedirect } from "next/navigation";
 
 export default function LegacyWebsiteCostPage() {
-  permanentRedirect("/services/website-design");
+  permanentRedirect("/small-business-website-quote-kansas-city");
 }

@@ -2,13 +2,13 @@ import type { GuidePageItem } from "@/data/guides";
 
 export const websiteQuoteGuide: GuidePageItem = {
   title: "What Goes Into a Small-Business Website Quote in Kansas City?",
-  seoTitle: "Small-Business Website Quotes in Kansas City",
-  description: "Compare Kansas City website quotes by scope, content, integrations, SEO, testing, ownership, and ongoing responsibilities before choosing a proposal.",
+  seoTitle: "Website Design Cost & Quotes in Kansas City",
+  description: "What drives small-business website design cost in Kansas City, and how to compare quotes by scope, content, integrations, SEO, and support.",
   path: "/small-business-website-quote-kansas-city",
   category: "Website Planning",
-  heroTitle: "What goes into a small-business website quote in Kansas City?",
+  heroTitle: "Small-business website cost in Kansas City: what goes into a quote?",
   heroIntro: "A website quote should explain the pages, content, design, functionality, launch work, ownership, and support you are buying. To compare proposals fairly, give each provider the same brief and ask them to separate included work, optional additions, recurring responsibilities, and exclusions. That makes differences in small-business website cost easier to understand.",
-  shortAnswerTitle: "Start with a shared scope before comparing the total.",
+  shortAnswerTitle: "Website cost follows scope. Compare the scope before the total.",
   shortAnswer: "Two website quotes can describe very different projects. One may assume you supply finished copy and upload every photo. Another may include interviews, writing, content migration, and testing. Ask what will be delivered, who supplies each input, how completion is checked, and what happens after launch.",
   publishedAt: "2026-10-16",
   updatedAt: "2026-10-16",
@@ -17,6 +17,7 @@ export const websiteQuoteGuide: GuidePageItem = {
   image: "/images/brand-art/digital-design-workshop.png",
   imageAlt: "Illustrated website planning workshop with design tools and page layouts",
   keyTakeaways: [
+    "Website design cost in Kansas City is driven by scope, content, integrations, and migration, not page count alone.",
     "Compare named deliverables and responsibilities, not just page counts.",
     "Ask what content, integrations, migration, and testing are included.",
     "Separate launch work from ongoing hosting, maintenance, and marketing.",
@@ -142,6 +143,8 @@ export const websiteQuoteGuide: GuidePageItem = {
     }
   ],
   faqItems: [
+    { question: "How much does a small-business website cost in Kansas City?", answer: "It depends on scope. Pages and layouts, who writes the copy, the forms and integrations involved, SEO and URL migration from an old site, testing, and ongoing support all move the price. Ask every provider to quote the same brief, then compare the named deliverables, not the totals alone." },
+    { question: "Why is website design pricing so different between Kansas City providers?", answer: "Lower quotes often assume you supply finished copy and images, skip migration planning, or exclude testing and support. Higher quotes may include discovery, writing, integrations, and launch verification. Ask each provider what is included, optional, and excluded." },
     { question: "Why do small-business website quotes vary so much?", answer: "Proposals may include different amounts of discovery, custom layout work, writing, integrations, migration, testing, and support. Compare the named deliverables and client responsibilities before treating two totals as equivalent." },
     { question: "Can I request a website quote before my content is ready?", answer: "Yes. Explain what exists and what needs to be created. Ask the provider to state who will write, edit, select images, upload material, and approve each page, along with any assumptions that could change the scope." },
     { question: "Does a website quote include ongoing SEO?", answer: "Only if the proposal says so. Ask for a list of launch SEO tasks and a separate description of any continued content, local-search, technical, or reporting work. No provider can guarantee a first-place Google ranking." },

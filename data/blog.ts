@@ -26,7 +26,7 @@ export const blogPosts: BlogPostItem[] = [
     readingTime: "9 min read",
     image: "/images/brand-art/digital-design-workshop.png",
     imageAlt: "Illustrated website planning workshop with design tools and page layouts",
-    targetKeywords: ["small business website quote", "website quote Kansas City", "what should a website quote include", "how to compare website quotes"]
+    targetKeywords: ["website design cost Kansas City", "small business website cost", "small business website quote", "website quote Kansas City", "what should a website quote include", "how to compare website quotes"]
   },
   {
     title: "Google Ads AI for Kansas City Small Businesses",
@@ -55,7 +55,7 @@ export const blogPosts: BlogPostItem[] = [
     readingTime: "11 min read",
     image: "/images/brand-art/search-discovery.png",
     imageAlt: "Illustration of a Kansas City business being discovered through local search",
-    targetKeywords: ["local SEO checklist", "local SEO for small business", "Kansas City local SEO", "small business SEO checklist"]
+    targetKeywords: ["local SEO Kansas City", "local SEO checklist", "local SEO for small business", "Kansas City local SEO", "small business SEO checklist"]
   },
   {
     title: "Website Redesign Checklist for Kansas City",

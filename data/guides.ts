@@ -40,12 +40,12 @@ export interface GuidePageItem {
 
 export const localSeoChecklistGuide: GuidePageItem = {
   title: "Local SEO Checklist for Kansas City Businesses",
-  seoTitle: "Local SEO Checklist for Kansas City Businesses",
+  seoTitle: "Local SEO Kansas City: A Practical Checklist",
   description: "Use this practical Kansas City local SEO checklist to improve your website, Google Business Profile, reviews, service-area signals, and lead tracking.",
   path: "/local-seo-checklist-kansas-city-small-businesses",
   category: "Local SEO",
   heroTitle: "Local SEO checklist for Kansas City businesses",
-  heroIntro: "A practical, prioritized guide to improving how your business appears in Google Search and Maps—without creating thin city pages or chasing empty rankings.",
+  heroIntro: "A practical, prioritized local SEO guide for Kansas City businesses that want to improve how they appear in Google Search and Maps—without creating thin city pages or chasing empty rankings.",
   shortAnswerTitle: "Local SEO works when Google and customers can verify the same clear story.",
   shortAnswer: "Start with an accurate Google Business Profile, a website that clearly explains services and service areas, consistent business information, credible reviews and links, and tracking for calls and forms. In a metro as spread out as Kansas City, relevance and proof are controllable; distance is not.",
   publishedAt: "2026-08-28",

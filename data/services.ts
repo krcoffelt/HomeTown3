@@ -63,7 +63,7 @@ export const services: ServiceItem[] = [
       {
         question: "Can you improve an existing website?",
         answer:
-          "Yes. The free marketing audit helps us identify whether focused improvements or a full rebuild will create the clearest path to more leads."
+          "Yes. Our website redesign service starts with a free marketing audit to identify whether focused improvements or a full rebuild will create the clearest path to more leads."
       },
       {
         question: "Will we be able to track leads from the website?",
@@ -72,7 +72,10 @@ export const services: ServiceItem[] = [
       }
     ],
     relatedLinks: [
-      { label: "What to compare in a website quote", href: "/small-business-website-quote-kansas-city" },
+      { label: "Website design cost in Kansas City", href: "/small-business-website-quote-kansas-city" },
+      { label: "Website redesign services", href: "/services/website-redesign" },
+      { label: "Home services website design", href: "/industries/home-services-website-design-kansas-city" },
+      { label: "Construction and contractor website design", href: "/industries/construction-website-design-kansas-city" },
       { label: "Website redesign checklist", href: "/website-redesign-checklist-kansas-city" },
       { label: "Small business website checklist", href: "/small-business-website-checklist-kansas-city" },
       { label: "Website builder vs custom website", href: "/website-builder-vs-custom-website-for-small-businesses" },
@@ -81,7 +84,7 @@ export const services: ServiceItem[] = [
       { label: "View website work", href: "/work" },
       { label: "Schedule a free marketing audit", href: "/contact#form" }
     ],
-    updatedAt: "2026-10-16"
+    updatedAt: "2026-12-06"
   },
   {
     title: "SEO That Builds Visibility",
@@ -93,7 +96,7 @@ export const services: ServiceItem[] = [
     description:
       "SEO for Kansas City small businesses that want to understand where they rank, what customers search for, and which improvements can create qualified traffic and real inquiries.",
     seoDescription:
-      "Kansas City SEO for small businesses: technical SEO, local visibility, content strategy, rankings, conversion tracking, and clear reporting.",
+      "Kansas City SEO services for small businesses: local SEO, Google Business Profile optimization, technical SEO, content, rankings, and conversion tracking.",
     features: [
       "Technical and on-page SEO audits",
       "Local search and service-area strategy",
@@ -129,6 +132,13 @@ export const services: ServiceItem[] = [
         items: ["Keyword-to-page mapping", "Local ranking visibility", "Competitor gap analysis", "Search Console evidence"]
       },
       {
+        eyebrow: "Local SEO Kansas City",
+        title: "Google Business Profile and map-pack visibility.",
+        body:
+          "Most local searches show the map pack before organic results. We handle Google Business Profile optimization and management—categories, services, service areas, photos, posts, and review requests—so your profile supports the same keywords as your website.",
+        items: ["Google Business Profile optimization", "Ongoing profile management and posts", "Review-request process", "Citation and NAP consistency"]
+      },
+      {
         eyebrow: "Beyond Rankings",
         title: "Rankings matter when they create qualified action.",
         body:
@@ -143,9 +153,9 @@ export const services: ServiceItem[] = [
           "We focus on real rankings, qualified organic traffic, priority pages, completed work, conversions, and the next opportunities—not a dashboard full of disconnected numbers."
       },
       {
-        question: "Do you handle local SEO?",
+        question: "Do you handle local SEO and Google Business Profile management?",
         answer:
-          "Yes. We work on service and location relevance, local search structure, on-site signals, technical health, and the conversion experience visitors reach from search."
+          "Yes. Local SEO in Kansas City includes Google Business Profile optimization and management, reviews, citations, service and location pages, technical health, and the conversion experience visitors reach from search."
       },
       {
         question: "How do we know whether SEO is producing leads?",
@@ -155,26 +165,26 @@ export const services: ServiceItem[] = [
     ],
     relatedLinks: [
       { label: "SEO for service businesses: a practical guide", href: "/seo-for-service-businesses" },
-      { label: "Local SEO checklist for Kansas City", href: "/local-seo-checklist-kansas-city-small-businesses" },
+      { label: "Local SEO Kansas City checklist", href: "/local-seo-checklist-kansas-city-small-businesses" },
       { label: "SEO vs. Google Ads", href: "/seo-vs-google-ads-kansas-city-small-businesses" },
       { label: "Conversion-focused websites", href: "/services/website-design" },
       { label: "Google and Meta ads", href: "/services/google-ads-management" },
       { label: "Kansas City service areas", href: "/locations" },
       { label: "Schedule a free marketing audit", href: "/contact#form" }
     ],
-    updatedAt: "2026-10-23"
+    updatedAt: "2026-12-06"
   },
   {
     title: "Google & Meta Ads",
     slug: "google-ads-management",
-    seoTitle: "Google Ads Management Kansas City",
+    seoTitle: "Google Ads & PPC Management Kansas City",
     heroTitle: "Google Ads management in Kansas City for leads and revenue",
     heroBadge: "Google & Meta Ads for Small Businesses",
     shortDescription: "Google and Meta campaigns built around qualified leads, real conversion tracking, and responsible growth.",
     description:
-      "Paid advertising for small businesses that need more than clicks, impressions, or reach. We build Google and Meta campaigns around qualified demand, strong landing pages, measurable conversions, and revenue goals.",
+      "PPC and paid advertising for Kansas City small businesses that need more than clicks, impressions, or reach. We build Google Ads and Meta campaigns around qualified demand, strong landing pages, measurable conversions, and revenue goals.",
     seoDescription:
-      "Google and Meta ads management for Kansas City small businesses, focused on qualified leads, landing pages, conversion tracking, and revenue growth.",
+      "Google Ads and PPC management for Kansas City small businesses, plus Meta ads—focused on qualified leads, landing pages, conversion tracking, and revenue.",
     features: [
       "Google Search and Meta campaign strategy",
       "Offer, keyword, audience, and creative alignment",
@@ -210,6 +220,13 @@ export const services: ServiceItem[] = [
         items: ["Search-intent campaigns", "Meta prospecting and retargeting", "Offer-to-landing-page alignment", "Budget priorities based on opportunity"]
       },
       {
+        eyebrow: "PPC Management",
+        title: "Pay-per-click management that protects your budget.",
+        body:
+          "Paid search should buy qualified attention, not just traffic. We manage keywords, negative keywords, bids, ad copy, and landing pages so Kansas City PPC spend goes toward people ready to call or request a quote.",
+        items: ["Keyword and negative-keyword management", "Bid and budget pacing", "Ad copy and extension testing", "Local service-area targeting"]
+      },
+      {
         eyebrow: "Real Conversions",
         title: "Optimize toward customers—not the easiest metric to inflate.",
         body:
@@ -218,6 +235,11 @@ export const services: ServiceItem[] = [
       }
     ],
     faqItems: [
+      {
+        question: "Are you a PPC agency in Kansas City?",
+        answer:
+          "Yes. We manage pay-per-click campaigns in Google Ads—search, call, and local campaigns—for Kansas City small businesses, alongside Meta ads when social demand makes sense. Every campaign is measured on calls, forms, and qualified leads."
+      },
       {
         question: "Do you manage both Google Ads and Meta Ads?",
         answer:
@@ -243,10 +265,100 @@ export const services: ServiceItem[] = [
       { label: "View selected work", href: "/work" },
       { label: "Schedule a free marketing audit", href: "/contact#form" }
     ],
-    updatedAt: "2026-09-25"
+    updatedAt: "2026-12-06"
   }
 ];
 
+/**
+ * Supporting services get their own indexable page for a distinct search intent,
+ * but stay out of the three-pillar service lists on the homepage and /services.
+ */
+export const supportingServices: ServiceItem[] = [
+  {
+    title: "Website Redesign",
+    slug: "website-redesign",
+    seoTitle: "Website Redesign Services Kansas City",
+    heroTitle: "Website redesign services for Kansas City small businesses",
+    heroBadge: "Website Redesign",
+    shortDescription: "Redesign an outdated small-business website without losing rankings, leads, or the content that already works.",
+    description:
+      "Website redesign for Kansas City small businesses whose current site looks dated, confuses visitors, or stopped producing leads. We audit what works, rebuild what doesn't, and protect your search visibility through the move.",
+    seoDescription:
+      "Website redesign services in Kansas City. Replace an outdated small-business website with a faster, clearer site—protecting rankings, URLs, and lead tracking.",
+    features: [
+      "Audit of current pages, rankings, and lead paths",
+      "Redesign, rebuild, or focused-refresh recommendation",
+      "URL inventory and redirect plan before launch",
+      "Rewritten messaging, proof, and calls to action",
+      "Conversion tracking verified on the new site"
+    ],
+    deliverables: [
+      "Current-site audit with keep, change, and retire decisions",
+      "New page structure, messaging, and mobile-first design",
+      "Redirect map that protects existing search visibility",
+      "Launch testing for forms, calls, and tracking",
+      "Post-launch ranking and lead monitoring"
+    ],
+    idealFor: [
+      "Businesses with an outdated website that no longer reflects the company",
+      "Owners whose site gets traffic but too few calls or quote requests",
+      "Teams moving off a DIY builder or a hard-to-update platform"
+    ],
+    process: [
+      "We audit the current site, its rankings, and where visitors drop off",
+      "We plan the new structure, copy, and redirects before design starts",
+      "We launch, verify redirects and tracking, and watch rankings and leads after the move"
+    ],
+    metaTags: ["Redesign", "SEO-Safe Migration", "Lead Tracking"],
+    proofProjectSlugs: ["noble-hardwoods", "wrapped-up-moving", "zj-carpentry-and-more"],
+    detailSections: [
+      {
+        eyebrow: "Redesign or Refresh",
+        title: "Not every outdated website needs a full rebuild.",
+        body:
+          "Some sites need new messaging and a cleaner contact path. Others need a new structure and platform. We start with the business goal and the current site's data, then recommend the smallest change that fixes the real problem.",
+        items: ["Focused refresh", "Full small-business website redesign", "Platform move off a DIY builder", "Service and location page rebuild"]
+      },
+      {
+        eyebrow: "Protect What Works",
+        title: "A redesign should not cost you rankings.",
+        body:
+          "Changing URLs without a plan is the fastest way to lose search traffic. We inventory existing pages, map redirects, keep content that already ranks, and monitor Search Console after launch.",
+        items: ["URL inventory and redirect map", "Ranking and traffic baseline", "Metadata and internal-link carryover", "Post-launch Search Console review"]
+      }
+    ],
+    faqItems: [
+      {
+        question: "How do I know if my business website needs a redesign?",
+        answer:
+          "Common signs: it looks dated on phones, visitors can't quickly tell what you do or where you work, it's hard for your team to update, or traffic isn't turning into calls and quote requests. A free audit shows whether a focused refresh or a full redesign makes more sense."
+      },
+      {
+        question: "Will a website redesign hurt my Google rankings?",
+        answer:
+          "It can if URLs change without redirects or ranking content is removed. We record your current rankings and pages first, map every changed URL, and monitor search performance after launch."
+      },
+      {
+        question: "Can you redesign a Wix, Squarespace, or WordPress site?",
+        answer:
+          "Yes. We can redesign on a new foundation and move the content, URLs, and tracking that matter, or recommend a focused refresh if the current platform still fits."
+      }
+    ],
+    relatedLinks: [
+      { label: "Website redesign checklist for Kansas City", href: "/website-redesign-checklist-kansas-city" },
+      { label: "Website design cost and quotes in Kansas City", href: "/small-business-website-quote-kansas-city" },
+      { label: "Kansas City website design", href: "/services/website-design" },
+      { label: "Website builder vs custom website", href: "/website-builder-vs-custom-website-for-small-businesses" },
+      { label: "SEO services in Kansas City", href: "/services/search-engine-optimization" },
+      { label: "View website redesign work", href: "/work" },
+      { label: "Schedule a free website audit", href: "/contact#form" }
+    ],
+    updatedAt: "2026-12-06"
+  }
+];
+
+export const allServices: ServiceItem[] = [...services, ...supportingServices];
+
 export function getServiceBySlug(slug: string) {
-  return services.find((service) => service.slug === slug);
+  return allServices.find((service) => service.slug === slug);
 }

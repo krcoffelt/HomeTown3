@@ -4,7 +4,7 @@ import { blogPosts } from "@/data/blog";
 import { industries } from "@/data/industries";
 import { locations } from "@/data/locations";
 import { projects } from "@/data/projects";
-import { services } from "@/data/services";
+import { allServices, services } from "@/data/services";
 import { site } from "@/data/site";
 import { getLlmsTxt } from "@/lib/seo/llms";
 import { createPageMetadata } from "@/lib/seo/metadata";
@@ -47,7 +47,7 @@ describe("LLM site index", () => {
     .map((project) => `/case-studies/${project.slug}`);
   const knownRoutes = new Set([
     ...coreRouteSeoEntries.map((entry) => entry.path),
-    ...services.map((service) => `/services/${service.slug}`),
+    ...allServices.map((service) => `/services/${service.slug}`),
     ...locations.map((location) => `/locations/${location.slug}`),
     ...industries.map((industry) => `/industries/${industry.slug}`),
     ...caseStudyRoutes,
