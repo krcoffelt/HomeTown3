@@ -1,0 +1,58 @@
+CONTRACTOR MARKETING IDEAS
+Editorial and research notes, December 4, 2026
+
+H1 — 7 Contractor Marketing Ideas to Book Winter Work and Line Up Spring Jobs
+SEO title — 7 Contractor Marketing Ideas for Winter and Spring
+Proposed path — /contractor-marketing-ideas
+Description — Seven contractor marketing ideas for Kansas City crews to fill winter openings, line up spring estimates, and track which efforts turn into booked jobs.
+Primary query — contractor marketing ideas
+Supporting queries — marketing ideas for contractors, contractor marketing strategies, contractor marketing plan
+
+WHY THIS POST
+
+The Hometown journal covers contractor website essentials, DecksRXKC, local SEO, and ad budgeting. The recent local drafts cover contractor project photography and Google Ads destinations. A contractor deciding which jobs to promote, when to start estimating spring work, and what to do with open quotes has a separate question. Keep broad commercial contractor, SEO, ads, and website design terms with their existing service and industry pages.
+
+Search results included broad idea lists from DonePages, Angi, and Jobber. Those results support the practical idea-list format. The Hometown draft applies the ideas to two different goals for a single crew, gives owners a script and a 30-day plan, and shows how to measure signed work. It uses Kansas City situations and an existing Noble Hardwoods example. It makes no claim about a universal slow season or an individual client's seasonal results.
+
+SE RANKING RESEARCH
+
+Retrieved December 4, 2026 using the US keyword database. The monthly history covers December 2025 through November 2026. Average monthly volume and the monthly history are separate vendor fields. Country estimates do not establish Kansas City demand. Difficulty is a vendor score and related keyword counts can overlap.
+
+Keyword                           Avg. volume  Difficulty  Dec 2025  Jan 2026  Nov 2026
+contractor marketing ideas                 40           6       140       140        50
+marketing ideas for contractors            40          22       140       140        50
+contractor marketing strategies            30           7         0         0        40
+contractor marketing plan                  10           9        30        30        20
+hvac marketing ideas                       70          13       260       210        90
+hvac marketing strategies                 170          16       320       320       210
+website audit checklist                   170          16       480       480       210
+marketing budget for small business       110           8       260       260       140
+
+SE Ranking classified the primary query as informational. The prior December and January estimates were both 140, versus 50 in November 2026. One observed winter offers a useful timing signal. A query ending in November 2025 returned no older monthly series, so recurring seasonality could not be established. SE Ranking returned no data for tested versions of “Google Business Profile holiday hours” or “slow season marketing.” Semrush returned no data because the connected account had zero API units. Kansas City Keyword Planner demand remains unverified.
+
+HVAC marketing ideas had a larger winter signal, and the wider HVAC strategies query had more volume. The contractor topic covered the trades Hometown can illustrate with existing flooring, deck, and painting work. A website audit checklist also had more volume, with substantial overlap with the published redesign and website checklists. The small-business marketing budget was a viable broader topic. The contractor topic had a closer fit with Hometown's strongest existing local examples and gave owners a specific December decision.
+
+Project 12051554, latest tracked observations on December 4. “Contractor SEO Kansas City” was position 23 on desktop and 5 on mobile. “Home services SEO Kansas City” was 10 and 7. “Home services website design Kansas City” was 2 and 1. These are ZIP 66213 organic tracking observations for adjacent commercial queries. The primary article query was absent from the tracked list and has no project baseline. The project and its tracking settings were left as found.
+
+PUBLIC SOURCES CHECKED
+
+- Hometown journal and existing coverage
+  https://hometownkc.agency/blog
+- DonePages exact-topic list
+  https://www.donepages.com/blog/contractor-marketing-ideas
+- Angi general-contractor list
+  https://www.angi.com/articles/general-contractor-marketing.htm
+- Jobber construction-marketing list
+  https://www.getjobber.com/academy/contracting/construction-marketing/
+- National Weather Service Kansas City climate normals
+  https://www.weather.gov/eax/kcrecnorm
+- Google Business Profile special hours and review guidance
+  https://support.google.com/business/answer/6303076?hl=en
+  https://support.google.com/business/answer/3474122?hl=en
+- Google Ads location options
+  https://support.google.com/google-ads/answer/9376662?hl=en
+- Hometown examples used in the draft
+  https://hometownkc.agency/case-studies/noble-hardwoods
+  https://hometownkc.agency/deck-contractor-website-design-kansas-city
+
+The HTML preview includes a local copy of the existing Noble Hardwoods quote-page screenshot. The draft points readers to the Kansas City Google Ads budget guide and Hometown’s free marketing audit. If published, add an entry on the journal and consider a contextual link from the contractor website checklist.
