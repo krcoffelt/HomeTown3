@@ -5,7 +5,7 @@ import { ProjectCard } from "@/components/ui/project-card";
 import { projects } from "@/data/projects";
 import { cn } from "@/lib/utils/cn";
 
-const filters = ["All", "Home Services", "Restaurant", "Catering", "Ministry", "Music", "Publishing"] as const;
+const filters = ["All", "Home Services", "Restaurant", "Catering", "Ministry", "Music", "Publishing", "Professional Services"] as const;
 
 export function WorkGrid() {
   const [activeFilter, setActiveFilter] = useState<(typeof filters)[number]>("All");

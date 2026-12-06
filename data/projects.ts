@@ -303,6 +303,24 @@ export const projects: ProjectItem[] = [
     result: "The finished site gives ACS a credible home that shows homeowners how their project will be prepped and painted and makes a free written estimate the obvious next step. Project stories explain the starting point, preparation, work, and finish, while interactive comparisons let visitors inspect the changes. The estimate form collects project type, timing, and city or ZIP without requiring a street address, and the four-step process explains what follows from estimate to final walkthrough.",
     liveUrl: "https://acspaintingkc.com/",
     updatedAt: "2026-10-29"
+  },
+  {
+    title: "Jenny’s Love Accounting",
+    slug: "jennys-love-accounting",
+    headline: "a Kansas City bookkeeping website for small business owners",
+    clientName: "Jenny’s Love Accounting",
+    category: "Professional Services",
+    summary: "Kansas City bookkeeping website that introduces Jenny, explains her services, and gives small business owners a direct way to reach her.",
+    description: "A website for an independent bookkeeping practice, built around plain-language service information and a personal introduction to the person behind the books.",
+    servicesProvided: ["Website Design", "Content Strategy"],
+    featuredImageUrl: "/images/work/jennys-love-accounting/homepage.webp",
+    imageAlt: "Jenny’s Love Accounting homepage with a Kansas City bookkeeping headline, a Contact Jenny button, and a photo of paperwork beside a laptop",
+    city: "Kansas City metro",
+    problem: "Small business owners looking for a bookkeeper need to know what help is available, who will handle their books, and how to start a conversation. Jenny’s Love Accounting needed a website that could answer those questions and reflect the personal service Jenny offers.",
+    solution: "We built the homepage around a clear Kansas City bookkeeping message and a short introduction to Jenny and her 20-plus years in accounting. Warm colors, serif typography, and a photo of bookkeeping in progress give the site a personal feel. The homepage pairs a direct contact button with a link to explore services, and the navigation keeps the About page, blog, contact page, and phone number within reach.",
+    result: "The finished site gives owners a clear path based on where they are in the decision. Someone ready to talk can call or contact Jenny directly. Someone still weighing their options can learn about her experience, review her services, or browse the blog before getting in touch.",
+    liveUrl: "https://www.jennyslove.com/",
+    updatedAt: "2026-11-08"
   }
 ];
 

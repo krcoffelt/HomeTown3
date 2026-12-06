@@ -1,6 +1,6 @@
 export type LeadStatus = "new" | "contacted" | "quoted" | "won" | "lost";
 
-export type ProjectCategory = "Restaurant" | "Catering" | "Music" | "Publishing" | "Home Services" | "Ministry";
+export type ProjectCategory = "Restaurant" | "Catering" | "Music" | "Publishing" | "Home Services" | "Ministry" | "Professional Services";
 
 export interface ProjectGalleryImage {
   url: string;

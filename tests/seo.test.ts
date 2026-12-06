@@ -241,7 +241,8 @@ describe("sitemaps", () => {
     const nextSlug = (slug: string) => caseStudies[(caseStudies.findIndex((project) => project.slug === slug) + 1) % caseStudies.length].slug;
     expect(nextSlug("zj-carpentry-and-more")).toBe("blue-river-home-care");
     expect(nextSlug("blue-river-home-care")).toBe("acs-painting-kc");
-    expect(nextSlug("acs-painting-kc")).toBe("noble-hardwoods");
+    expect(nextSlug("acs-painting-kc")).toBe("jennys-love-accounting");
+    expect(nextSlug("jennys-love-accounting")).toBe("noble-hardwoods");
   });
 
   it("includes Dragonfly Catering case-study screenshots in the image sitemap", () => {

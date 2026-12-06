@@ -38,7 +38,7 @@ export function ContactForm({
   detailsPlaceholder = "What do you sell, where do leads come from today, and what are you unsure is working?",
   formId = "contact-form",
   heading = "Where should we send your audit follow-up?",
-  helperText = "We'll ask for a few more details next. Takes under a minute.",
+  helperText,
   serviceNeeded = "Free Marketing Audit",
   submitLabel = "Request My Free Marketing Audit",
   successBody = "We'll review your details and reach out to schedule the consultation.",
@@ -153,7 +153,7 @@ export function ContactForm({
             onFocus={markStarted}
             onChange={(event) => setValues((prev) => ({ ...prev, email: event.target.value }))}
           />
-          {!expanded ? (
+          {!expanded && helperText ? (
             <p className={helperClass}>{helperText}</p>
           ) : null}
         </div>

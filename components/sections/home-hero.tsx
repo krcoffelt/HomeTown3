@@ -16,7 +16,8 @@ const reelSlugs = [
   "lupi-docs",
   "voxwhite",
   "blue-river-home-care",
-  "acs-painting-kc"
+  "acs-painting-kc",
+  "jennys-love-accounting"
 ];
 
 function RotatingBadge() {
@@ -64,8 +65,6 @@ export function HomeHero() {
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
             Kansas City marketing agency
           </span>
-          <span className="hidden sm:inline">Websites — SEO — Google &amp; Meta ads</span>
-          <span className="hidden lg:inline">39.0997° N, 94.5786° W</span>
         </div>
 
         <div className="my-auto py-10 md:py-8">
@@ -106,10 +105,10 @@ export function HomeHero() {
               <div>
                 <div className="flex items-center gap-0.5 text-[#ffc94d]" aria-hidden="true">
                   {Array.from({ length: 5 }).map((_, index) => (
-                    <StarIcon key={index} className="h-4 w-4" />
+                    <StarIcon key={index} className="h-[18px] w-[18px]" />
                   ))}
                 </div>
-                <p className="mt-1 text-sm text-primary-foreground/60">
+                <p className="mt-1 text-base text-primary-foreground/60">
                   <span className="font-medium text-primary-foreground">5.0</span> from Google reviews
                 </p>
               </div>

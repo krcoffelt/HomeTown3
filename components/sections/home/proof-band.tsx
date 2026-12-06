@@ -2,6 +2,7 @@ import { AnimatedCounter } from "@/components/ui/animated-counter";
 import { Marquee } from "@/components/ui/marquee";
 import { Reveal } from "@/components/ui/reveal";
 import { projects } from "@/data/projects";
+import { cn } from "@/lib/utils/cn";
 
 const stats = [
   { value: 139, prefix: "", suffix: "", decimals: 0, label: "Form leads in one month — up from zero", client: "Wrapped Up Moving" },
@@ -17,28 +18,34 @@ export function ProofBand() {
         <div className="grid gap-8 md:grid-cols-12">
           <p className="eyebrow md:col-span-4">Proof, not promises</p>
           <Reveal className="md:col-span-8">
-            <h2 id="proof-heading" className="max-w-3xl text-3xl font-medium leading-[1.12] tracking-[-0.035em] md:text-[2.75rem]">
-              We measure marketing by the calls, forms, and booked jobs it creates.{" "}
-              <span className="text-muted-foreground">Here&apos;s what that looked like for a few Kansas City clients.</span>
+            <h2 id="proof-heading" className="max-w-3xl text-3xl font-medium leading-[1.08] tracking-[-0.04em] md:text-[2.75rem]">
+              We measure marketing by the calls, forms, and <em className="serif-accent text-[1.12em]">booked jobs</em> it creates.
             </h2>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
+              Here&apos;s what that looked like for a few Kansas City clients.
+            </p>
           </Reveal>
         </div>
 
-        <div className="mt-16 grid gap-px border-y border-foreground/12 bg-foreground/12 sm:grid-cols-2 lg:grid-cols-4 md:mt-24">
+        <ul className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-[1.25rem] border border-border bg-border md:mt-14 lg:grid-cols-4">
           {stats.map((stat, index) => (
-            <Reveal
+            <li
               key={stat.label}
-              delay={index * 0.08}
-              className="bg-background py-10 sm:px-8 sm:first:pl-0 lg:[&:nth-child(3)]:pl-8 sm:[&:nth-child(3)]:pl-0"
+              className={cn(
+                "flex min-w-0 flex-col px-3.5 py-5 sm:p-7 xl:p-8",
+                index === 0 ? "bg-accent text-accent-foreground" : "bg-card text-foreground"
+              )}
             >
-              <p className="mono-label text-muted-foreground">{stat.client}</p>
-              <p className="mt-6 font-display text-[clamp(3.5rem,6.4vw,6rem)] font-semibold leading-none tracking-[-0.06em]">
+              <p className={cn("mono-label", index !== 0 && "text-muted-foreground")}>{stat.client}</p>
+              <p className="mt-5 whitespace-nowrap font-display text-[clamp(2.25rem,6.2vw,5.75rem)] font-semibold leading-none tracking-[-0.065em] sm:mt-8">
                 <AnimatedCounter value={stat.value} prefix={stat.prefix} suffix={stat.suffix} decimals={stat.decimals} />
               </p>
-              <p className="mt-4 max-w-[16rem] text-base leading-snug text-muted-foreground">{stat.label}</p>
-            </Reveal>
+              <p className={cn("mt-3 max-w-[16rem] text-sm leading-snug sm:mt-4 sm:text-base", index !== 0 && "text-muted-foreground")}>
+                {stat.label}
+              </p>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
 
       <div className="mt-16 border-y border-foreground/12 py-7 md:mt-24 md:py-9" aria-label="Clients">
